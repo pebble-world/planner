@@ -36,3 +36,6 @@ doc/decisions/
 # binary, so not shipped. pub.dev rewrites README's relative image links to the
 # `repository` URL (GitHub raw), so they still render on the package page.
 doc/screenshots/
+
+# Claude Code session instructions for maintainers. Not useful to package users.
+CLAUDE.md
